@@ -13,7 +13,7 @@
 |   Week   |Brianne|Ally|Ryan|   Group Goals   | Due/Events |
 |----------|-------------|----------|----------|-----------------|-----|
 |Feb 20| | | | Assign Basic roles, Create a basic Timeline| Weekly meeting|
-|Feb 26| WASP documentation| FastQTL/MatrixQTL documentation| Leafcutter documentation| Research our software, as well as sQTLs and .BAM files. Be prepared to explain at weekly meeting. Upload all papers and notes if available to git before Repo check**| Mar 1st, Repo Check #1|
+|Feb 26| WASP SOP| FastQTL/MatrixQTL SOP| Leafcutter SOP| Research our software, as well as sQTLs and .BAM files. Be prepared to explain at weekly meeting. Upload all papers and notes if available to git before Repo check**| Mar 1st, Repo Check #1|
 |Mar 5 | | | | |Spring Break|
 |Mar 12| | | | |Group presentations Mar 13/15|
 |Mar 19| | | | |Repo Check Mar 22|
