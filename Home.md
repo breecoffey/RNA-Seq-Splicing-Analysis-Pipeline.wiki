@@ -14,8 +14,8 @@
 |----------|-------------|----------|----------|-----------------|-----|
 |Feb 20| | | | Assign Basic roles, Create a basic Timeline| Weekly meeting|
 |Feb 26| WASP SOP| FastQTL/MatrixQTL SOP| Leafcutter SOP| Research our software, as well as sQTLs and .BAM files. Be prepared to explain at weekly meeting. Upload all papers and notes if available to git before Repo check**| Mar 1st, Repo Check #1|
-|Mar 5 | | | | |Spring Break|
-|Mar 12| | | | |Group presentations Mar 13/15|
+|Mar 5 | | | |Begin and complete group presentation. Practice with our softwares and play with BAM files|Spring Break|
+|Mar 12| | | |Meet Monday before to practice the presentation.|Group presentations Mar 13/15|
 |Mar 19| | | | |Repo Check Mar 22|
 |Mar 26| | | | |5 Minute group presentation Mar 29|
 |Apr 2| | | | | |
