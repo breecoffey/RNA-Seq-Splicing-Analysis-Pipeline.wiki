@@ -1,8 +1,8 @@
 # Welcome to the RNA-Seq-Splicing-Analysis-Pipeline wiki!
 **Software requests:**
-WASP
-MatrixQTL
-LeafCutter (complete)
+* WASP
+* MatrixQTL
+* LeafCutter (complete)
 
 **Goal:**
 * Build a pipeline that quantifies RNA splicing and performs sQTL mapping
