@@ -20,7 +20,7 @@
 |Feb 26| WASP SOP| FastQTL/MatrixQTL SOP| Leafcutter SOP| Research our software, as well as sQTLs and .BAM files. Be prepared to explain at weekly meeting. Upload all papers and notes if available to git before Repo check**| Mar 1st, Repo Check #1|
 |Mar 5 |slides - implementation plan|slides - introduction|slides - introduction/weekly benchmarks|Begin and complete group presentation. Practice with our softwares and play with BAM files|Spring Break|
 |Mar 12| perform more extensive research on WASP, test with toy data| practice with toy data set in FastQTL| Practice LeafCutter with toy data|Meet Monday before to practice the presentation.|Group presentations Mar 15|
-|Mar 19| begin writing code to utilize software as necessary| write code| write code| begin implementing code|Repo Check Mar 22|
+|Mar 19| begin writing code to utilize software as necessary| begin practicing with MatrixEQTL| alter leafcutter output to be acceptable for MatrixEQTL input| begin implementing code|Repo Check Mar 22|
 |Mar 26| test code| test code| test code| |5 Minute group presentation Mar 29|
 |Apr 2| finish debugging code| finish debugging| finish debugging|| |
 |Apr 9| finish debuggig| finish debugging| finish debugging|finish debugging | |
