@@ -21,7 +21,7 @@
 |Mar 5 |slides - implementation plan|slides - introduction|slides - introduction/weekly benchmarks|Begin and complete group presentation. Practice with our softwares and play with BAM files|Spring Break|
 |Mar 12| perform more extensive research on WASP, test with toy data| practice with toy data set in FastQTL| Practice LeafCutter with toy data|Meet Monday before to practice the presentation.|Group presentations Mar 15|
 |Mar 19| begin writing code to utilize software as necessary| begin practicing with MatrixEQTL| alter leafcutter output to be acceptable for MatrixEQTL input| begin implementing code|Repo Check Mar 22|
-|Mar 26| test code| test code| test code| |5 Minute group presentation Mar 29|
+|Mar 26| make bash script| make bash script| make bash script| unify our scripts into one pipeline|5 Minute group presentation Mar 29|
 |Apr 2| finish debugging code| finish debugging| finish debugging|| |
 |Apr 9| finish debuggig| finish debugging| finish debugging|finish debugging | |
 |Apr 16| assemble group presentation| assemble group presentation| assemble group presentation| |Finish Project Apr 17. Repo Check Apr 19|
